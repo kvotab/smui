@@ -1,0 +1,10 @@
+.DS_Store
+*.code-workspace
+
+# Python bytecode, produced whenever a test imports a helper as a module
+__pycache__/
+*.pyc
+
+# SKB's code test case for erosion_corrosion/tests (make-local-fixtures.py); not ours to publish
+# JMPReader.jl's test tables for smui/tests/test_jmp.py (fetch-jmp-fixtures.py); not ours
+smui/tests/local/
